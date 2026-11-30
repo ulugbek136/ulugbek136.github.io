@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>youtube-avto — automatic YouTube video creator</title>
+<style>
+  body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #111827; background: #f8fafc; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 10px; }
+  h2 { font-size: 21px; margin: 34px 0 8px; }
+  .lead { color: #4b5563; font-size: 19px; }
+  nav a { margin-right: 18px; color: #e11d48; }
+  footer { margin-top: 48px; color: #6b7280; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  <h1>youtube-avto</h1>
+  <p class="lead">A personal tool that turns a topic into a finished educational video and, when the channel owner asks, uploads it to their own YouTube channel.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Writes a script for a topic (English or Uzbek).</li>
+    <li>Records narration with a text-to-speech voice and adds word-by-word subtitles.</li>
+    <li>Assembles stock footage and freely licensed images into a video, with a thumbnail.</li>
+    <li>Optionally uploads the finished video to the owner's YouTube channel through the YouTube Data API, after the owner signs in with Google and grants permission.</li>
+  </ul>
+
+  <h2>How YouTube access is used</h2>
+  <p>The app asks only for permission to upload videos and thumbnails (<code>youtube.upload</code>) and to read the connected channel's name (<code>youtube.readonly</code>). It never asks for or stores a Google password. Access can be removed at any time in the app ("Disconnect") or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+  <p>youtube-avto uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+  <h2>O'zbekcha qisqacha</h2>
+  <p>youtube-avto — mavzudan avtomatik ta'limiy video yasaydigan shaxsiy dastur. Kanal egasining ruxsati bilan tayyor videoni uning YouTube kanaliga yuklaydi. Parol so'ralmaydi va saqlanmaydi.</p>
+
+  <footer>youtube-avto · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
+</main>
+</body>
+</html>
